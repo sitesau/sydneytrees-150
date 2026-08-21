@@ -1,0 +1,19 @@
+{
+  "wheel_id": 167,
+  "structure": "umbrella",
+  "slug": "sydneytrees-150",
+  "project": "tree-removal-sydney-d17d257a5b119c823f3874466ff7c541faa31d5d",
+  "parent_t1_ref": "sydneytrees-001",
+  "node_role": "buffer",
+  "money_target": "sydneytrees.net.au",
+  "primary_kw": "tree removal sydney",
+  "intended_url": "https://sitesau.github.io/sydneytrees-150/",
+  "writeback_nonce": "e9c22e47ac411764",
+  "links": [
+    {
+      "target_url": "https://tree-removal-sydney-guide.netlify.app/",
+      "anchor": "tree removal sydney",
+      "rel": "follow"
+    }
+  ]
+}
